@@ -1,1 +1,1 @@
-![ER-diagram](https://drive.google.com/file/d/1D05kYcoDJg_QIvxeJsnw9gnRoEFtjOdY/view?usp=sharing)
+![ER-diagram](https://github.com/UladKonop/test-guru/blob/master/ER_diagram.jpg)
